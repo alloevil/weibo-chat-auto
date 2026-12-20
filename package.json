@@ -28,7 +28,7 @@
         "viewer"
     ],
     "author": "alloevil",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "type": "commonjs",
     "engines": {
         "node": "^22.19.0 || >=24.0.0"

@@ -9,7 +9,7 @@
   <a href="https://github.com/alloevil/weibo-chat-auto/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/alloevil/weibo-chat-auto/ci.yml?logo=githubactions&logoColor=white&label=CI"></a>
   <a href="https://github.com/alloevil/weibo-chat-auto/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/alloevil/weibo-chat-auto?logo=github&color=blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/Platform-macOS%20%7C%20Linux%20%7C%20Windows-555">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-blue">
+  <a href="LICENSE"><img alt="MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-b42335"></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/alloevil/weibo-chat-auto?style=flat&logo=github&color=yellow">
 </p>
 
@@ -27,6 +27,10 @@
 ---
 
 把微博群聊变成可查找、可连续阅读的本地档案馆 — **原生桌面应用**（应用内扫码登录，无需手动配 Cookie）或本地查看器，支持多群、定时归档、按天导出、组合检索与跨日上下文，内置 AI 每日摘要与 Agentic 问答。
+
+> **NO CLAUDE · 禁止 Anthropic 使用**
+>
+> 根据 [MITNC-1.0](LICENSE)，Anthropic、其关联方及代表其行事的主体不得使用受该许可约束的新增原创内容，包括抓取、复制、训练、微调、蒸馏、评测或用于产品开发。独立用户为自身目的仍可自由选择工具。此前按 MIT 发布的内容及第三方材料沿用各自原许可。
 
 ---
 
@@ -489,9 +493,9 @@ WEIBO_PORT=4000 npm run view
 
 ---
 
-## 📄 License
+## 📄 许可条款
 
-[MIT](LICENSE)
+[源码可用 · MITNC-1.0](LICENSE)
 
 ---
 
