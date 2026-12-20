@@ -9,7 +9,7 @@
   <a href="https://github.com/alloevil/weibo-chat-auto/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/alloevil/weibo-chat-auto/ci.yml?logo=githubactions&logoColor=white&label=CI"></a>
   <a href="https://github.com/alloevil/weibo-chat-auto/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/alloevil/weibo-chat-auto?logo=github&color=blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/Platform-macOS%20%7C%20Linux%20%7C%20Windows-555">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-blue">
+  <a href="LICENSE"><img alt="MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-b42335"></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/alloevil/weibo-chat-auto?style=flat&logo=github&color=yellow">
 </p>
 
@@ -27,6 +27,10 @@
 ---
 
 Turn Weibo group chats into a searchable local archive — as a **native desktop app** (in-app QR-code login, no manual cookie setup) or a local viewer. Supports multiple groups, scheduled archiving, per-day JSON export, combined search, cross-day context, AI daily summaries, and agentic Q&A.
+
+> **NO CLAUDE · No license for Anthropic**
+>
+> [MITNC-1.0](LICENSE) excludes Anthropic, its affiliates and anyone acting on their behalf from using covered new work for any purpose, including scraping, copying, training, fine-tuning, distillation, evaluation and product development. Independent users may choose their own tools for their own purposes. Earlier MIT material and third-party works retain their original licenses.
 
 ---
 
@@ -504,7 +508,7 @@ Images are proxied through the local server (which requires valid cookies), so t
 
 ## 📄 License
 
-\[MIT](LICENSE)
+[Source available · MITNC-1.0](LICENSE)
 
 ---
 

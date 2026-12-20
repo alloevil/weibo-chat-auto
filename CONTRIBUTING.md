@@ -63,4 +63,4 @@ npm run view           # 启动查看器 → http://localhost:3456
 
 ## License
 
-提交即表示你同意你的贡献以 [MIT License](LICENSE) 授权。
+请仅提交你有权授权的内容。提交新增原创贡献即表示同意按 [MITNC-1.0](LICENSE) 授权。此前按 MIT 发布的内容及第三方材料保留原许可和署名。
